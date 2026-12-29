@@ -21,17 +21,22 @@ I'm an undergraduate at **Guangdong University of Technology**, majoring in **In
 
 ## 🚀 Featured Project
 
-### [Ceramic Filter Missing-Plate Detection](https://github.com/Partial2005/Kirisaki_project/tree/ceramic-filter-vision)
+### [陶瓷过滤机缺板视觉检测与报警仿真 / Ceramic Filter Missing-Plate Detection](https://github.com/Partial2005/Kirisaki_project/tree/ceramic-filter-vision/ceramic-filter-missing-plate-detection)
 
-A computer vision system that detects missing filter plates from rotating equipment imagery, confirms alarms across consecutive frames, and generates an alarm visualization video.
+基于 **YOLOv8 + OpenCV** 的工业视觉检测项目：从旋转中的陶瓷过滤机图像里识别缺失扇形板，通过连续帧确认触发报警，并生成可视化仿真视频。
 
-- **Model:** YOLOv8, single-class missing-plate detection
-- **Dataset:** 220 training / 56 validation / 76 sequential test images
-- **Validation:** Precision **0.965**, Recall **0.984**, mAP50 **0.996**
-- **Cross-domain test:** Precision **0.993**, Recall **0.810**
-- **Alarm logic:** consecutive-frame confirmation with simulation video output
+| 项目内容 | 说明 |
+|---|---|
+| 检测模型 | YOLOv8 单类缺板检测 |
+| 数据集 | 220 张训练 / 56 张验证 / 76 张序列测试图像 |
+| 验证集 | Precision **0.965** · Recall **0.984** · mAP50 **0.996** |
+| 跨域测试 | Precision **0.993** · Recall **0.810** |
+| 报警逻辑 | 连续帧确认，第 2 帧触发报警 |
+| 工程内容 | 训练代码、推理仿真、完整数据集、模型权重、演示视频 |
 
-[View source](https://github.com/Partial2005/Kirisaki_project/tree/ceramic-filter-vision) · [Watch simulation video](https://github.com/Partial2005/Kirisaki_project/blob/ceramic-filter-vision/ceramic-filter-missing-plate-detection/sim_out_gpu/sim_video.mp4)
+![陶瓷过滤机缺板检测报警画面](https://raw.githubusercontent.com/Partial2005/Partial2005/main/assets/project-alarm.jpg)
+
+[项目源码](https://github.com/Partial2005/Kirisaki_project/tree/ceramic-filter-vision/ceramic-filter-missing-plate-detection) · [数据集](https://github.com/Partial2005/Kirisaki_project/tree/ceramic-filter-vision/ceramic-filter-missing-plate-detection/dataset) · [模型权重](https://github.com/Partial2005/Kirisaki_project/blob/ceramic-filter-vision/ceramic-filter-missing-plate-detection/runs/detect/v8n_gpu/weights/best.pt) · [仿真视频](https://github.com/Partial2005/Kirisaki_project/blob/ceramic-filter-vision/ceramic-filter-missing-plate-detection/sim_out_gpu/sim_video.mp4)
 
 ## 📊 GitHub Stats
 
